@@ -149,3 +149,12 @@ hr::after {
     font-weight: bold;
     font-style: italic;
 }
+
+@font-face {
+  font-family: 'MadokaRunes2';
+  src:  url('fonts/MadokaRunes-2.0.woff2') format('woff2'),
+}
+
+.runes {
+  font-family: 'MadokaRunes2', Fallback, sans-serif;
+}
